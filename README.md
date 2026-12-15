@@ -1,6 +1,6 @@
 # The 2027 Global Marketing Calendar: live lead-magnet site
 
-A fast, mobile-first, static website (plain HTML, CSS and JavaScript, no frameworks and no build step) that turns Vraj Shah's 31-page PDF into an interactive calendar with a lead form.
+A fast, mobile-first, static website (plain HTML, CSS and JavaScript, no frameworks and no build step) that turns Vraj Shah's 30-page PDF into an interactive calendar with a lead form.
 
 - **123 dated occasions** across 8 regions, all free to browse (month tabs, region and industry filters, search)
 - **"Start promoting now"** and **"Coming up next"** panels, computed from today's date and each playbook's lead time

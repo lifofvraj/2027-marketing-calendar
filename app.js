@@ -259,7 +259,7 @@
       h += '<p class="loading">Loading the playbook…</p>';
     } else {
       var sec = function (t) { return '<div class="sec"><div class="dg-lbl">' + LOCK + esc(t) + '</div><div class="skel" aria-hidden="true"><i></i><i></i><i></i></div></div>'; };
-      h += '<div class="gate"><div><div class="dg-lbl">Meta ad ideas</div><div class="ad"><div class="ad-h"><b>Ad 1</b> · ' + esc(p.ad1.o) + " · " + esc(p.ad1.f) + '</div><div class="skel" aria-hidden="true" style="margin-top:8px"><i></i><i></i></div></div></div><div class="gate-ov"><h3>Unlock this playbook, free</h3><p>Get the 31-page PDF and every playbook opens on this page: ad copy, Reel ideas, who it suits and budget tips.</p><button class="btn btn-accent" type="button" data-unlock>Get the free PDF &amp; unlock</button></div><div class="gate-box"><div class="blur" aria-hidden="true">' + sec("Ad 2 and the full ad copy") + sec("Content / Reel idea") + sec("Best for") + sec("Budget & timing tip") + '</div></div></div>';
+      h += '<div class="gate"><div><div class="dg-lbl">Meta ad ideas</div><div class="ad"><div class="ad-h"><b>Ad 1</b> · ' + esc(p.ad1.o) + " · " + esc(p.ad1.f) + '</div><div class="skel" aria-hidden="true" style="margin-top:8px"><i></i><i></i></div></div></div><div class="gate-ov"><h3>Unlock this playbook, free</h3><p>Get the 30-page PDF and every playbook opens on this page: ad copy, Reel ideas, who it suits and budget tips.</p><button class="btn btn-accent" type="button" data-unlock>Get the free PDF &amp; unlock</button></div><div class="gate-box"><div class="blur" aria-hidden="true">' + sec("Ad 2 and the full ad copy") + sec("Content / Reel idea") + sec("Best for") + sec("Budget & timing tip") + '</div></div></div>';
     }
     return h;
   }
