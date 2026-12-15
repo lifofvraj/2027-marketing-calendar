@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 2027 Global Marketing Calendar (free) · Vraj Shah</title>
+<meta name="description" content="123 dated occasions across 8 regions, 48 ready-to-run playbooks with Meta Ads and Reel ideas, and a free 31-page PDF. Plan every festival, holiday and shopping event of 2027.">
+<meta name="theme-color" content="#16141A">
+<link rel="canonical" href="https://lifofvraj.github.io/2027-marketing-calendar/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vraj Shah">
+<meta property="og:title" content="The 2027 Global Marketing Calendar (free)">
+<meta property="og:description" content="Every festival, holiday and shopping event worth marketing in 2027, with ready-to-run Meta Ads and Reel ideas. Explore the dates free, download the 31-page PDF.">
+<meta property="og:url" content="https://lifofvraj.github.io/2027-marketing-calendar/">
+<meta property="og:image" content="https://lifofvraj.github.io/2027-marketing-calendar/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The 2027 Global Marketing Calendar by Vraj Shah: 123 occasions, 48 playbooks, 8 regions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The 2027 Global Marketing Calendar (free)">
+<meta name="twitter:description" content="123 occasions, 48 playbooks, 8 regions. Plan every 2027 campaign with ready-to-run Meta Ads and Reel ideas.">
+<meta name="twitter:image" content="https://lifofvraj.github.io/2027-marketing-calendar/assets/og-image.png">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#explore">Skip to the calendar</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="The 2027 Global Marketing Calendar, home"><span class="brand-y">2027</span><span class="brand-t">Global Marketing Calendar</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#explore">Calendar</a><a href="#playbooks">Playbooks</a><a href="#toolkit">Toolkit</a><a href="#hire">Work with Vraj</a>
+    </nav>
+    <button class="btn btn-sm btn-accent" type="button" data-scroll-form id="navCta">Get the free PDF</button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero dark" aria-labelledby="hero-h">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker">Free planning guide · 2027 edition · by Vraj Shah</p>
+      <h1 id="hero-h"><span class="yr" aria-hidden="true">2027</span><span class="sr-only">2027 </span>The Global Marketing&nbsp;Calendar</h1>
+      <p class="lede">Every festival, holiday, shopping event and sports moment worth marketing, with ready-to-run Meta Ads and content ideas for each one. Explore every date here for free, then unlock the full playbooks and the 31-page PDF.</p>
+      <div class="hero-cta">
+        <button class="btn btn-lg btn-accent" type="button" data-scroll-form>Get the free PDF</button>
+        <a class="btn btn-lg btn-ghost" href="#explore">Explore the calendar</a>
+      </div>
+      <dl class="stats" aria-label="What is inside">
+        <div><dt>Dated occasions</dt><dd id="statOcc">123</dd></div>
+        <div><dt>Occasion playbooks</dt><dd id="statPlay">48</dd></div>
+        <div><dt>Regions covered</dt><dd id="statReg">8</dd></div>
+      </dl>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="cover">
+        <div class="cover-top"><span>Free planning guide</span><span>31 pages</span></div>
+        <div class="cover-yr">2027</div>
+        <div class="cover-t">The Global<br>Marketing Calendar</div>
+        <div class="cover-strip" id="coverStrip"></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="strip-label">Jump to a month</p>
+    <div class="mstrip" id="heroStrip" role="group" aria-label="Jump to a month"></div>
+  </div>
+</section>
+
+<!-- EXPLORER -->
+<section class="explorer" id="explore" aria-labelledby="explore-h">
+  <div class="wrap">
+    <p class="kick">Explore the calendar</p>
+    <h2 class="h2" id="explore-h">Plan your year, one month at a time</h2>
+    <p class="sec-lede">All 123 dates are free. Filter by region or industry, search for an occasion, and tap any one that has a playbook to see when to start promoting.</p>
+
+    <div class="now" id="now" aria-live="polite"></div>
+
+    <div class="controls" role="search" aria-label="Filter occasions">
+      <div class="field search">
+        <label for="q">Search occasions</label>
+        <input id="q" type="search" placeholder="Try Diwali, Valentine, Black Friday…" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label for="ind">Industry</label>
+        <select id="ind"><option value="">All industries</option></select>
+      </div>
+      <div class="field toggle">
+        <label class="check"><input type="checkbox" id="onlyPlay"><span>Only occasions with a playbook</span></label>
+      </div>
+      <div class="field regions" role="group" aria-labelledby="regLabel">
+        <span class="lbl" id="regLabel">Region <em>(pick one or more)</em></span>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="ctl-foot">
+        <p class="count" id="count" role="status" aria-live="polite"></p>
+        <button class="linkbtn" type="button" id="reset" hidden>Reset filters</button>
+      </div>
+    </div>
+
+    <div class="tabs-wrap">
+      <div class="tabs" role="tablist" aria-label="Months of 2027" id="tabs"></div>
+    </div>
+    <div class="panel" id="panel" role="tabpanel" tabindex="-1" aria-live="polite"></div>
+
+    <div class="legend" aria-label="Legend">
+      <span class="flag t">Tentative</span><span>Moon-dependent date (Islamic calendar). Confirm a day or two before.</span>
+      <span class="flag a">Approx / TBA</span><span>Date window not officially announced yet.</span>
+    </div>
+    <p class="fine">All 2027 dates were checked in December 2026 against timeanddate.com, Drik Panchang (New Delhi), the Government of India 2027 holiday list and official NFL, ICC, FIFA, World Rugby and Amazon announcements. Hindu festival dates can differ by a day in some regions, so always confirm locally before you lock spend.</p>
+  </div>
+</section>
+
+<!-- PLAYBOOK TEASERS -->
+<section class="pb" id="playbooks" aria-labelledby="pb-h">
+  <div class="wrap">
+    <p class="kick">Occasion playbooks</p>
+    <h2 class="h2" id="pb-h">What a playbook gives you</h2>
+    <p class="sec-lede">Each of the 48 playbooks tells you when to start, hands you two Meta ad ideas and a Reel idea, says which industries it suits, and ends with a budget tip. Three are open for you to read now. The rest unlock free with your email.</p>
+    <div class="pb-grid" id="pbGrid"></div>
+    <p class="pb-more"><button class="btn btn-ghost-dark" type="button" id="browseAll">Browse all 48 in the calendar</button></p>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section class="toolkit" id="toolkit" aria-labelledby="tk-h">
+  <div class="wrap">
+    <p class="kick">Evergreen toolkit</p>
+    <h2 class="h2" id="tk-h">Two tools you will reuse every season</h2>
+    <div class="tk-grid">
+      <article class="tk" id="tkChecklist"></article>
+      <article class="tk" id="tkHooks"></article>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD FORM -->
+<section class="get dark" id="get" aria-labelledby="get-h">
+  <div class="wrap get-in">
+    <div class="get-copy">
+      <p class="kicker">Free · No card · Instant download</p>
+      <h2 class="h2" id="get-h">Get the free PDF and unlock every playbook</h2>
+      <ul class="ticks">
+        <li><b>31-page designed PDF</b> to print, share with your team or keep on your desk.</li>
+        <li><b>All 48 playbooks</b> unlocked on this page: lead times, Meta ad ideas, Reel ideas, budget tips.</li>
+        <li><b>Festive Meta Ads checklist</b> and a <b>32-hook swipe file</b>.</li>
+        <li><b>Optional:</b> a free Instagram + Google profile audit from me.</li>
+      </ul>
+      <div class="get-art" aria-hidden="true"><div class="cover"><div class="cover-top"><span>Free planning guide</span><span>31 pages</span></div><div class="cover-yr">2027</div><div class="cover-t">The Global<br>Marketing Calendar</div><div class="cover-strip" id="coverStrip2"></div></div></div>
+    </div>
+    <div class="get-card" id="getCard">
+      <form id="leadForm" novalidate aria-describedby="privacy">
+        <h3 class="card-h">Send me the calendar</h3>
+        <div class="err-sum" id="errSum" role="alert" hidden></div>
+        <div class="grid2">
+          <div class="field"><label for="f-name">Your name <b aria-hidden="true">*</b></label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+          <div class="field"><label for="f-email">Email <b aria-hidden="true">*</b></label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+        </div>
+        <div class="field"><label for="f-biz">Business name <b aria-hidden="true">*</b></label><input id="f-biz" name="business" type="text" autocomplete="organization" required aria-describedby="e-biz"><p class="err" id="e-biz"></p></div>
+        <div class="grid2">
+          <div class="field"><label for="f-ind">Industry <b aria-hidden="true">*</b></label>
+            <select id="f-ind" name="industry" required aria-describedby="e-ind"><option value="">Choose one…</option></select><p class="err" id="e-ind"></p></div>
+          <div class="field"><label for="f-country">Country <b aria-hidden="true">*</b></label><input id="f-country" name="country" type="text" list="countries" autocomplete="country-name" required aria-describedby="e-country"><datalist id="countries"></datalist><p class="err" id="e-country"></p></div>
+        </div>
+        <div class="field"><label for="f-ig">Instagram handle <span class="opt">(optional)</span></label><input id="f-ig" name="instagram" type="text" placeholder="@yourbrand" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="e-ig"><p class="err" id="e-ig"></p></div>
+        <div class="field hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check audit"><input type="checkbox" id="f-audit" name="audit"><span>I'd like a free Instagram + Google profile audit</span></label>
+        <button class="btn btn-lg btn-accent btn-block" type="submit" id="submitBtn"><span class="btn-t">Unlock &amp; download the PDF</span></button>
+        <p class="privacy" id="privacy">I'll only use these details to send you the calendar and, if you ticked the box, your audit. No spam, and I never sell your data. To have your details removed, just DM <a href="https://www.instagram.com/lifeofvraj/" rel="noopener">@lifeofvraj</a>. This page uses Meta Pixel and Google Analytics to count visits and show relevant ads.</p>
+      </form>
+      <div class="success" id="success" hidden tabindex="-1">
+        <div class="ok-badge" aria-hidden="true">✓</div>
+        <h3 class="card-h" id="okH">You're in!</h3>
+        <p id="okP">Your PDF is downloading and every playbook on this page is now unlocked.</p>
+        <div class="ok-actions">
+          <button class="btn btn-accent" type="button" id="dlAgain">Download the PDF again</button>
+          <a class="btn btn-ghost-dark" href="#explore" id="goExplore">Open the playbooks</a>
+        </div>
+        <p class="ok-audit" id="okAudit" hidden>Your audit is queued. For the fastest reply, DM the word <b>“AUDIT”</b> to <a href="https://www.instagram.com/lifeofvraj/" rel="noopener">@lifeofvraj</a> on Instagram.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIRE CTA -->
+<section class="hire" id="hire" aria-labelledby="hire-h">
+  <div class="wrap">
+    <p class="kicker">One last thing</p>
+    <h2 class="h2 big" id="hire-h">Want this done<br>for you?</h2>
+    <p class="sec-lede light">A calendar is only as good as the campaigns behind it. If you'd rather spend your time running the business, I can plan, produce and run all of this for you.</p>
+    <div class="offers">
+      <article class="offer">
+        <p class="o-k">Start here · Free</p>
+        <h3>Instagram + Google profile audit</h3>
+        <ul><li>Profile, bio, highlights and grid first impression</li><li>Content and Reels review: what's working, what's not</li><li>Google Business Profile: photos, reviews, posts and visibility</li><li>3 quick wins you can act on this week</li></ul>
+      </article>
+      <article class="offer alt">
+        <p class="o-k">Full service</p>
+        <h3>Social media management</h3>
+        <ul><li>Shoots &amp; production</li><li>Post-production &amp; Reels editing</li><li>Graphics &amp; creative</li><li>Meta Ads strategy &amp; management</li><li>Google Business Profile management</li></ul>
+        <p class="price">Full social media management starting at <b>₹55K/month</b></p>
+      </article>
+    </div>
+    <div class="how">
+      <p class="kick-o">How the free audit works</p>
+      <ol>
+        <li><b>DM <span class="audit-word">“AUDIT”</span></b> to <a href="https://www.instagram.com/lifeofvraj/" rel="noopener" data-cta="instagram-inline">@lifeofvraj</a> on Instagram</li>
+        <li>Share your Instagram handle and Google Business Profile link</li>
+        <li>Get a clear review with 3 quick wins you can act on right away</li>
+      </ol>
+    </div>
+    <div class="hire-cta">
+      <a class="btn btn-lg btn-accent" href="https://www.instagram.com/lifeofvraj/" target="_blank" rel="noopener" data-cta="instagram">DM “AUDIT” on Instagram</a>
+      <button class="btn btn-lg btn-ghost" type="button" id="copyAudit">Copy the word AUDIT</button>
+      <a class="btn btn-lg btn-ghost" href="https://lifofvraj.github.io/portfolio/" target="_blank" rel="noopener" data-cta="portfolio">See my portfolio</a>
+    </div>
+    <p class="who"><b>Vraj Shah</b> · Marketing lead · 9+ years in social media, paid ads &amp; content · Ahmedabad, India</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><b>Vraj Shah</b> · <a href="https://www.instagram.com/lifeofvraj/" rel="noopener">@lifeofvraj</a> · <a href="https://lifofvraj.github.io/portfolio/" rel="noopener">lifofvraj.github.io/portfolio</a></p>
+    <p class="fine">© 2027 Vraj Shah. Lead times are practical starting points from hands-on campaign experience, not fixed rules. Platform features change often, so check Meta's Business Help Centre before you launch.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" hidden><button class="btn btn-accent btn-block" type="button" data-scroll-form>Get the free PDF</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="pbDialog" aria-labelledby="pbTitle"></dialog>
+
+<noscript><div class="noscript">This calendar needs JavaScript to filter and to unlock the playbooks and the PDF. Please turn it on and reload.</div></noscript>
+
+<script src="config.js"></script>
+<script src="track.js"></script>
+<script src="data.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>
