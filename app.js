@@ -127,9 +127,9 @@
     var countries = ["India", "United States", "United Kingdom", "United Arab Emirates", "Canada", "Australia", "New Zealand", "Singapore", "Saudi Arabia", "Qatar", "Kuwait", "Oman", "Bahrain", "Germany", "France", "Spain", "Italy", "Netherlands", "Ireland", "Sweden", "Switzerland", "Portugal", "Brazil", "Mexico", "Argentina", "Colombia", "Chile", "Peru", "China", "Hong Kong", "Japan", "South Korea", "Taiwan", "Thailand", "Vietnam", "Malaysia", "Indonesia", "Philippines", "Sri Lanka", "Bangladesh", "Nepal", "Pakistan", "South Africa", "Nigeria", "Kenya", "Egypt", "Turkey", "Israel"];
     $("#countries").innerHTML = countries.map(function (c) { return '<option value="' + c + '">'; }).join("");
     $("#statOcc").textContent = D.events.length; $("#statPlay").textContent = D.plays.length; $("#statReg").textContent = D.regions.length;
-    var strip = months.map(function (m) { return '<i style="background:' + m.accent + '"></i>'; }).join("");
+    var strip = months.map(function () { return "<i></i>"; }).join("");
     $("#coverStrip").innerHTML = strip; $("#coverStrip2").innerHTML = strip;
-    $("#heroStrip").innerHTML = months.map(function (m) { return '<button type="button" data-jump="' + m.n + '" style="background:' + m.accent + '" aria-label="' + m.name + ' 2027">' + m.name.slice(0, 3) + "</button>"; }).join("");
+    $("#heroStrip").innerHTML = months.map(function (m) { return '<button type="button" data-jump="' + m.n + '" aria-label="' + esc(m.name) + ' 2027">' + esc(m.name.slice(0, 3)) + "</button>"; }).join("");
   }
   function syncControls() {
     $$(".chip").forEach(function (b) { b.setAttribute("aria-pressed", String(state.regions.indexOf(b.getAttribute("data-reg")) > -1)); });

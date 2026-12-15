@@ -13,7 +13,7 @@ A fast, mobile-first, static website (plain HTML, CSS and JavaScript, no framewo
 ```
 calendar-site/
 ├── index.html              the page
-├── styles.css              design (dark editorial hero, one accent colour per month)
+├── styles.css              design, matched to the Vraj Shah portfolio (mono, Bricolage Grotesque)
 ├── app.js                  calendar explorer, playbook dialog, lead form, unlock logic
 ├── track.js                Meta Pixel / GA4 loaders, UTM + referrer capture, event helpers
 ├── config.js               THE one file you edit: Pixel ID, GA4 ID, lead endpoint (placeholders now)
@@ -25,7 +25,7 @@ calendar-site/
 │   ├── 2027-Global-Marketing-Calendar-Vraj-Shah.pdf   the download
 │   ├── og-image.png        1200x630 social preview
 │   ├── favicon.svg, favicon-32.png, apple-touch-icon.png
-│   └── fonts/              Fraunces + Inter, subset to Latin + the rupee sign (about 60 KB total)
+│   └── fonts/              legacy Fraunces + Inter files (the page loads Bricolage Grotesque, Instrument Sans and DM Mono the same way as the portfolio)
 ├── apps-script/Code.gs     Google Apps Script that writes leads to a Sheet
 └── tools/
     ├── build_data.py       regenerates data.js and vault.js from the PDF source (data.py)
